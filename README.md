@@ -25,7 +25,9 @@
 * [rkcosmos/deepcut](https://github.com/rkcosmos/deepcut) - A Thai word tokenization library using Deep Neural Network (Python) :star:
 * [rathpanyowat/Thai-zip-code-latitude-and-longitude](https://github.com/rathpanyowat/Thai-zip-code-latitude-and-longitude) - รวมพิกัด lat, long ตามรหัสไปรษณีย์ (JSON || Excel)
 * [codesanook/thailand-administrative-division-province-district-subdistrict-sql](https://github.com/codesanook/thailand-administrative-division-province-district-subdistrict-sql) - ฐานข้อมูล จังหวัด อำเภอ ตำบล ละติจูด ลองจิจูด
+* [nuttakulsv/thailand-map](https://github.com/nuttakulsv/thailand-map) - แผนที่ประเทศไทย 77 จังหวัด 928 อำเภอ พร้อมเว็บระบายสีแผนที่จากตาราง Excel (SVG || GeoJSON || TopoJSON)
 * [Siam-Lottery/thai-lottery-widget](https://github.com/Siam-Lottery/thai-lottery-widget) - โค้ดตรวจหวย (PHP)
+* [nuttakulsv/thai-lottery-api](https://github.com/nuttakulsv/thai-lottery-api) - ผลสลากกินแบ่งรัฐบาลย้อนหลังถึงปี 2553 เป็น JSON ไม่ต้องใช้คีย์ พร้อมฟังก์ชันตรวจสลาก (JavaScript || JSON)
 * [vue-thailand-address](https://github.com/gluons/vue-thailand-address) - ตัวช่วยกรอกที่อยู่ของไทย สำหรับ Vue
 * [pythainav](https://github.com/ninyawee/pythainav) - ดึงข้อมูลกองทุนไทย (Python)
 * [thaifin](https://github.com/ninyawee/thaifin) - ดึงข้อมูลพื้นฐานหุ้น (Python)
