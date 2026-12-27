@@ -16,6 +16,7 @@
 * [earthchie/jquery.Thailand.js](https://github.com/earthchie/jquery.Thailand.js) - ตัวช่วยกรอกที่อยู่ที่ดีที่สุดในไทย ไม่ต้องใช้ Server Side! (JavaScript) :star:
 * [ETDA/e-TaxInvoice-PDFgen](https://github.com/ETDA/e-TaxInvoice-PDFgen) - โปรแกรมสร้างใบกํากับภาษีในรูปแบบ PDF/A-3 (C#)
 * [magbizcloud/thai-tax](https://github.com/magbizcloud/thai-tax) - สูตรภาษีไทย: VAT ภาษีหัก ณ ที่จ่าย กำหนดยื่นแบบ และเงินเพิ่มยื่นภาษีช้า คิดเป็นสตางค์ ไม่มี dependency (JavaScript)
+* [GeoThai/data](https://github.com/GeoThai/data) - ข้อมูลจังหวัด อำเภอ ตำบล และรหัสไปรษณีย์ตามรหัสกรมการปกครอง ตรวจเทียบ 7 แหล่ง พร้อม HTTP API แพ็กเกจ npm และ PyPI ดูทั้งหมดที่ [geothai.fasu.dev](https://geothai.fasu.dev) (JSON || CSV || Excel || SQLite || TypeScript || Python)
 * [gluons/vue-thailand-address](https://github.com/gluons/vue-thailand-address) - Thai address input for Vue (JavaScript && Vue.js)
 * [greatfriends/ThaiBahtText](https://github.com/greatfriends/ThaiBahtText) - แปลง "121.50 บาท" --> "หนึ่งร้อยยี่สิบเอ็ดบาทห้าสิบสตางค์" (C# || Visual Basic && Javascript)
 * [kobkrit/nlp_thai_resources](https://github.com/kobkrit/nlp_thai_resources) - 30+ collections of Thai Natural Language Processing libraries.
