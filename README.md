@@ -94,6 +94,7 @@
 * [Chris](https://medium.com/@chrisza)
 * [Line Developers Thailand](https://medium.com/linedevth)
 * [awesome-bangkok](https://github.com/ninyawee/awesome-bangkok) - a curation of digital Bangkok including, but not limit to webapp, data sources, projects, etc.
+* [FreeKitHub (ภาษาไทย)](https://freekithub.com/th/text/batch-translator/) - รวม 80 เครื่องมือเว็บฟรีสำหรับนักพัฒนาและงานเอกสารที่ทำงานในเบราว์เซอร์ 100% (แปลไฟล์ JSON i18n/SRT แบบกลุ่ม, [บีบอัด PDF](https://freekithub.com/th/pdf/pdf-compressor/), [บีบอัดรูปภาพ](https://freekithub.com/th/image/compressor/)) พร้อม [MCP server](https://freekithub.com/mcp) ฟรีสำหรับ AI Agent
 
 
 # ลิขสิทธิ์
